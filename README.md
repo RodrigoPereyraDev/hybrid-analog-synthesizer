@@ -99,8 +99,4 @@ The VCA and ADSR circuits are based on the following public sources and were ada
 1. VCA design: [YouTube video](https://www.youtube.com/watch?v=A3Ix850C6TY).
 2. ADSR envelope generator: D. Martinez, *Analog Modular Synthesizer*, MIT 6.101 Final Project Report, May 2017. [PDF](https://web.mit.edu/6.101/www/s2017/projects/dominikm_Project_Final_Report.pdf).
 
-Credit for the original circuit designs belongs to their authors; the MIT license below applies only to the original work in this repository (firmware, adaptations, enclosure, PCB layouts and documentation).
-
-## License
-
-Released under the [MIT License](LICENSE).
+Credit for the original circuit designs belongs to their authors.
